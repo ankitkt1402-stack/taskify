@@ -1,0 +1,460 @@
+/* =========================================
+   WEEKLY TASK PAGE
+========================================= */
+
+.weekly-task-page {
+  min-height: 100%;
+  background: transparent;
+  padding: 28px clamp(16px, 3vw, 40px);
+  font-family: "Martel Sans", ui-sans-serif, system-ui, sans-serif;
+  color: #172554;
+  box-sizing: border-box;
+}
+
+.weekly-task-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--portal-surface);
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: var(--portal-shadow);
+  border: 1px solid var(--portal-border);
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: var(--portal-blue);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 22px;
+}
+
+.back-button:hover {
+  color: var(--portal-blue-hover);
+}
+
+.weekly-task-card h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--portal-text);
+}
+
+.subtitle {
+  margin: 8px 0 25px;
+  color: var(--portal-muted);
+  font-size: 15px;
+}
+
+
+/* =========================================
+   WEEK INFO
+========================================= */
+
+.week-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--portal-blue-soft);
+  border: 1px solid var(--portal-blue-border);
+  padding: 15px 18px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.week-info strong {
+  color: var(--portal-blue);
+  font-size: 15px;
+}
+
+.week-info span {
+  color: var(--portal-muted);
+  font-size: 14px;
+}
+
+
+/* =========================================
+   SUCCESS / ERROR
+========================================= */
+
+.success-message {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  padding: 12px 15px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.error-message {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 12px 15px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.existing-tasks-loading {
+  margin: 0 0 18px;
+  color: var(--portal-muted);
+  font-size: 13px;
+}
+
+.existing-day-tasks {
+  margin: -2px 0 18px;
+  padding: 14px;
+  border: 1px solid var(--portal-border);
+  border-radius: 10px;
+  background: var(--portal-surface);
+}
+
+.existing-day-tasks h4 {
+  margin: 0 0 8px;
+  color: var(--portal-text-secondary);
+  font-size: 13px;
+}
+
+.existing-day-tasks ul {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.existing-day-tasks li {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--portal-border);
+  color: var(--portal-text);
+  font-size: 13px;
+}
+
+.existing-day-tasks li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.existing-day-tasks li > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.existing-task-status {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--portal-blue-soft);
+  color: var(--portal-blue);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   PRIORITY
+========================================= */
+
+.priority-section {
+  margin-bottom: 25px;
+}
+
+.priority-section label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--portal-text-secondary);
+}
+
+.priority-section select {
+  width: 220px;
+  padding: 11px 13px;
+  border: 1px solid var(--portal-border-strong);
+  border-radius: 9px;
+  background: var(--portal-input-bg);
+  color: var(--portal-text);
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.priority-section select:focus {
+  border-color: var(--portal-blue);
+  box-shadow: 0 0 0 3px var(--portal-blue-soft);
+}
+
+.day-card {
+  background: var(--portal-surface-alt);
+  border: 1px solid var(--portal-border);
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 18px;
+  transition: 0.2s ease;
+}
+
+.day-card:hover {
+  border-color: var(--portal-blue-border);
+  box-shadow: var(--portal-shadow);
+}
+
+.day-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--portal-border);
+}
+
+.day-header h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  color: var(--portal-text);
+}
+
+.day-header span {
+  color: var(--portal-muted);
+  font-size: 13px;
+}
+
+
+/* =========================================
+   TASK INPUTS
+========================================= */
+
+.day-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bullet {
+  width: 20px;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--portal-blue);
+  text-align: center;
+}
+
+.task-input-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--portal-border-strong);
+  border-radius: 9px;
+  background: var(--portal-input-bg);
+  color: var(--portal-text);
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+  box-sizing: border-box;
+}
+
+.task-input-row input::placeholder {
+  color: var(--portal-muted);
+}
+
+.task-input-row input:focus {
+  border-color: var(--portal-blue);
+  box-shadow: 0 0 0 3px var(--portal-blue-soft);
+}
+
+
+/* =========================================
+   REMOVE TASK
+========================================= */
+
+.remove-task {
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #dc2626;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.remove-task:hover {
+  background: #fecaca;
+}
+
+
+/* =========================================
+   ADD ANOTHER TASK
+========================================= */
+
+.add-another-task {
+  margin-top: 15px;
+  border: none;
+  background: transparent;
+  color: #4f46e5;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 5px 0;
+}
+
+.add-another-task:hover {
+  color: #3730a3;
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   SAVE BUTTON
+========================================= */
+
+.save-weekly-task {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: var(--portal-blue);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.save-weekly-task:hover {
+  background: var(--portal-blue-hover);
+  transform: translateY(-1px);
+}
+
+.save-weekly-task:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .weekly-task-page {
+    padding: 20px 15px;
+  }
+
+  .weekly-task-card {
+    padding: 22px 18px;
+    border-radius: 14px;
+  }
+
+  .weekly-task-card h1 {
+    font-size: 27px;
+  }
+
+  .week-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .priority-section select {
+    width: 100%;
+  }
+
+  .day-card {
+    padding: 17px;
+  }
+
+  .existing-day-tasks li {
+    flex-wrap: wrap;
+  }
+
+  .task-input-row {
+    gap: 7px;
+  }
+
+  .bullet {
+    width: 15px;
+  }
+
+  .remove-task {
+    width: 32px;
+    height: 32px;
+  }
+}
+/* Fix Add Another Task button */
+.day-card button[type="button"]:not(.remove-task) {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: fit-content;
+  padding: 8px 0;
+  margin: 4px 0 0 32px;
+  color: var(--portal-blue);
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.day-card button[type="button"]:not(.remove-task):hover {
+  color: var(--portal-blue-hover);
+  text-decoration: underline;
+}
+
+/* Keep task inputs properly aligned */
+.day-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.task-input-row {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) 35px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.task-input-row input {
+  width: 100%;
+  min-width: 0;
+}
+
+.task-input-row .remove-task {
+  justify-self: end;
+}
+
+@media (max-width: 768px) {
+  .day-card button[type="button"]:not(.remove-task) {
+    margin-left: 22px;
+  }
+
+  .task-input-row {
+    grid-template-columns: 15px minmax(0, 1fr) 32px;
+    gap: 7px;
+  }
+}

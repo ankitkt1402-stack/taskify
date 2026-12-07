@@ -1,0 +1,817 @@
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Martel Sans", ui-sans-serif, system-ui, sans-serif;
+    /* transparent so the aurora layer is visible everywhere */
+    background: transparent;
+    color: #172033;
+  }
+}
+
+/* LOGIN PAGE */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: transparent;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.10);
+
+  border: 1px solid #e5e7eb;
+}
+
+/* HEADER */
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #2563eb;
+  color: white;
+
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.login-header h1 {
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.login-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* WELCOME */
+
+.welcome-section {
+  margin-bottom: 25px;
+}
+
+.welcome-section h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.welcome-section p {
+  color: #64748b;
+}
+
+/* FORM */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #334155;
+}
+
+.form-group input {
+  width: 100%;
+
+  padding: 13px 14px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-group input::placeholder {
+  color: #94a3b8;
+}
+
+/* LOGIN BUTTON */
+
+.login-button {
+  width: 100%;
+
+  padding: 13px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #2563eb;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.login-button:hover {
+  background: #1d4ed8;
+}
+
+.login-button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+/* ERROR */
+
+.login-error {
+  background: #fef2f2;
+  color: #dc2626;
+
+  border: 1px solid #fecaca;
+
+  padding: 11px 13px;
+
+  border-radius: 8px;
+
+  margin-bottom: 20px;
+
+  font-size: 14px;
+}
+
+/* REGISTER */
+
+
+
+.register-section {
+  text-align: center;
+
+  margin-top: 25px;
+  padding-top: 22px;
+
+  border-top: 1px solid #e5e7eb;
+}
+
+.register-section p {
+  display: inline;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.register-section button {
+  margin-left: 5px;
+
+  border: none;
+  background: transparent;
+
+  color: #2563eb;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.register-section button:hover {
+  text-decoration: underline;
+}
+
+
+.success-message {
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  background-color: #e8f8ee;
+  color: #167443;
+  border: 1px solid #b7e7c8;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.success-message p {
+  margin: 8px 0 0;
+}
+
+.success-message a {
+  color: #116b3a;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.error-message {
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  background-color: #fff0f0;
+  color: #b42332;
+  border: 1px solid #f5c2c7;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 48px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px;
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 48px;
+  box-sizing: border-box;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+
+/* Professional access denied page */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #f4f7ff, #eef2ff);
+}
+
+.access-denied-card {
+  width: 100%;
+  max-width: 440px;
+  box-sizing: border-box;
+  padding: 38px 34px 26px;
+  background: #ffffff;
+  border: 1px solid #e5eaf5;
+  border-radius: 20px;
+  box-shadow: 0 18px 50px rgba(30, 41, 100, 0.10);
+  text-align: center;
+  animation: accessFadeIn 0.35s ease-out;
+}
+
+.access-icon {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.22);
+}
+
+.access-icon span {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.access-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.access-denied-card h2 {
+  margin: 0 0 12px;
+  color: #172554;
+  font-size: 27px;
+  line-height: 1.3;
+  font-weight: 750;
+}
+
+.access-description {
+  margin: 0 auto 24px;
+  max-width: 340px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.access-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  margin-bottom: 24px;
+  text-align: left;
+  background: #f5f7ff;
+  border: 1px solid #e3e8ff;
+  border-radius: 12px;
+}
+
+.access-lock {
+  font-size: 22px;
+}
+
+.access-info strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #312e81;
+  font-size: 14px;
+}
+
+.access-info p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.access-login-link {
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 18px;
+  background: linear-gradient(90deg, #4f46e5, #4338ca);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.access-login-link:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(79, 70, 229, 0.22);
+}
+
+.access-footer {
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #edf0f7;
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+@keyframes accessFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .access-denied-card {
+    padding: 30px 22px 22px;
+    border-radius: 16px;
+  }
+
+  .access-denied-card h2 {
+    font-size: 23px;
+  }
+
+  .access-description {
+    font-size: 13px;
+  }
+}
+
+
+.login-welcome-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.welcome-hand-icon {
+  flex-shrink: 0;
+  color: #5145e5;
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 48px;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  padding: 0;
+  transform: translateY(-50%);
+  border: none;
+  border-radius: 8px;
+  color: #64748b;
+  background: transparent;
+  cursor: pointer;
+}
+
+.password-toggle-btn:hover {
+  color: #5145e5;
+  background: #f0efff;
+}
+
+.password-toggle-btn:focus-visible {
+  outline: 2px solid #5145e5;
+  outline-offset: 2px;
+}
+
+
+/* =========================================================
+   UNIFIED FONT, BLACK / WHITE / BLUE PALETTE & NIGHT MODE
+   ========================================================= */
+
+.employee-profile-page,
+.task-details-page,
+.edit-task-page,
+.auth-page {
+  font-family: "Martel Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Light mode accent unification (Black / White / Blue) */
+.management-card button,
+.text-action-btn,
+.back-btn,
+.welcome-hand-icon {
+  color: var(--portal-blue) !important;
+}
+
+.view-btn {
+  color: var(--portal-blue) !important;
+  background: var(--portal-blue-soft) !important;
+  border-color: var(--portal-blue-border) !important;
+}
+
+.view-btn:hover {
+  background: var(--portal-blue-soft-hover) !important;
+}
+
+.edit-btn,
+.save-btn {
+  background: var(--portal-blue) !important;
+  color: #ffffff !important;
+}
+
+.edit-btn:hover,
+.save-btn:hover {
+  background: var(--portal-blue-hover) !important;
+}
+
+/* Night mode surface, text, table & form overrides */
+.dark body {
+  color: var(--portal-text);
+}
+
+.dark .auth-card,
+.dark .login-card,
+.dark .access-denied-card,
+.dark .account-modal,
+.dark .delete-modal,
+.dark .filtered-task-card,
+.dark .employee-task-header,
+.dark .summary-card,
+.dark .employee-tasks,
+.dark .task-card,
+.dark .edit-task-card,
+.dark .monthly-table-wrapper,
+.dark .loading-box,
+.dark .empty-box,
+.dark .empty-state {
+  background: var(--portal-surface) !important;
+  border-color: var(--portal-border) !important;
+  color: var(--portal-text) !important;
+  box-shadow: var(--portal-shadow) !important;
+}
+
+.dark .info-box,
+.dark .access-info,
+.dark .monthly-report-table th,
+.dark .employee-tasks .task-item {
+  background: var(--portal-surface-alt) !important;
+  border-color: var(--portal-border) !important;
+  color: var(--portal-text) !important;
+}
+
+.dark .monthly-report-table td {
+  background: var(--portal-surface) !important;
+  border-color: var(--portal-border) !important;
+  color: var(--portal-text-secondary) !important;
+}
+
+.dark .monthly-report-table tbody tr:hover td {
+  background: var(--portal-row-hover) !important;
+}
+
+.dark .monthly-report-table tr.sunday-row td {
+  background: rgba(37, 99, 235, 0.1) !important;
+}
+
+.dark .monthly-report-table textarea,
+.dark .monthly-report-table select,
+.dark .monthly-report-table input,
+.dark .task-status-dropdown,
+.dark .account-form input,
+.dark .account-form select,
+.dark .edit-task-card input,
+.dark .edit-task-card select,
+.dark .edit-task-card textarea,
+.dark .auth-card input,
+.dark .login-card input {
+  background: var(--portal-input-bg) !important;
+  border-color: var(--portal-border-strong) !important;
+  color: var(--portal-text) !important;
+}
+
+.dark .monthly-report-table button {
+  background: var(--portal-blue) !important;
+  color: #ffffff !important;
+}
+
+.dark .monthly-report-table button:hover:not(:disabled) {
+  background: var(--portal-blue-hover) !important;
+}
+
+.dark .dashboard-heading h1,
+.dark .section-header h2,
+.dark .recent-header h2,
+.dark .task-filter-heading h2,
+.dark .employee-info h3,
+.dark .management-card h3,
+.dark .filtered-task-main h3,
+.dark .employee-task-header h1,
+.dark .tasks-heading h2,
+.dark .summary-card strong,
+.dark .task-header h1,
+.dark .edit-header h1,
+.dark .info-box strong,
+.dark .auth-header h1,
+.dark .auth-card h2,
+.dark .account-modal h2,
+.dark .delete-modal h2 {
+  color: var(--portal-text) !important;
+}
+
+.dark .dashboard-heading p,
+.dark .section-header p,
+.dark .recent-header p,
+.dark .management-card p,
+.dark .filtered-task-main p,
+.dark .filtered-task-meta,
+.dark .employee-task-header p,
+.dark .tasks-heading p,
+.dark .summary-card span,
+.dark .task-description,
+.dark .edit-header p,
+.dark .info-box label,
+.dark .auth-header p,
+.dark .form-subtitle,
+.dark .auth-footer p,
+.dark .dashboard-footer,
+.dark .delete-modal-message,
+.dark .empty-box p,
+.dark .empty-state p {
+  color: var(--portal-muted) !important;
+}
+
+.dark .secondary-btn,
+.dark .account-cancel-btn,
+.dark .cancel-delete-btn {
+  background: var(--portal-surface-alt) !important;
+  border-color: var(--portal-border) !important;
+  color: var(--portal-text-secondary) !important;
+}
+
+.dark .dashboard-footer {
+  border-top-color: var(--portal-border) !important;
+}
+
+.dark .add-task-page,
+.dark .weekly-task-page,
+.dark .weekly-report-page,
+.dark .employee-profile-page,
+.dark .edit-task-page,
+.dark .task-details-page {
+  color: var(--portal-text);
+}
+
+.dark .tasks-page .progress-value,
+.dark .tasks-page .updating-label,
+.dark .tasks-page .tasks-loading p {
+  color: var(--portal-muted) !important;
+}
+
+.dark .tasks-page .empty-state h2,
+.dark .tasks-page .delete-modal-message strong,
+.dark .form-group label,
+.dark .form-field label,
+.dark .edit-task-card .cancel-btn {
+  color: var(--portal-text-secondary) !important;
+}
+
+.dark .employee-task-table thead {
+  background: var(--portal-table-head);
+}
+
+.dark .employee-task-table th {
+  color: var(--portal-muted) !important;
+  border-color: var(--portal-border);
+}
+
+.dark .employee-task-table td {
+  color: var(--portal-text-secondary) !important;
+  border-color: var(--portal-border);
+}
+
+.dark .employee-task-table tbody tr:hover {
+  background: var(--portal-row-hover);
+}
+
+.dark .employee-task-table td:first-child strong,
+.dark .empty-box h3 {
+  color: var(--portal-text) !important;
+}
+
+.dark .employee-task-table td:first-child p,
+.dark .profile-progress span,
+.dark .employee-task-table td:nth-child(5),
+.dark .employee-task-table td:nth-child(6),
+.dark .empty-box p {
+  color: var(--portal-muted) !important;
+}
+
+.dark .monthly-report-buttons .back-dashboard-btn,
+.dark .edit-task-card .cancel-btn {
+  background: var(--portal-surface-alt);
+  border-color: var(--portal-border) !important;
+}
+
+.dark .edit-loading,
+.dark .edit-error,
+.dark .loading-task,
+.dark .task-error {
+  background: var(--portal-bg);
+  color: var(--portal-text);
+}
+
+:where(
+  .auth-button,
+  .login-button,
+  .add-task-btn,
+  .add-task-header-btn,
+  .save-weekly-task,
+  .save-btn,
+  .edit-btn,
+  .weekly-report-page button,
+  .monthly-report-buttons button,
+  .monthly-report-table td button
+):not(:disabled):not([aria-disabled="true"]) {
+  position: relative;
+  overflow: hidden;
+}
+
+:where(
+  .auth-button,
+  .login-button,
+  .add-task-btn,
+  .add-task-header-btn,
+  .save-weekly-task,
+  .save-btn,
+  .edit-btn,
+  .weekly-report-page button,
+  .monthly-report-buttons button,
+  .monthly-report-table td button
+):not(:disabled):not([aria-disabled="true"])::after {
+  position: absolute;
+  inset: -45% auto -45% -60%;
+  width: 42%;
+  transform: skewX(-18deg);
+  background: linear-gradient(
+    105deg,
+    transparent 8%,
+    rgb(96 165 250 / 45%) 50%,
+    transparent 92%
+  );
+  content: "";
+  pointer-events: none;
+  transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+:where(
+  .auth-button,
+  .login-button,
+  .add-task-btn,
+  .add-task-header-btn,
+  .save-weekly-task,
+  .save-btn,
+  .edit-btn,
+  .weekly-report-page button,
+  .monthly-report-buttons button,
+  .monthly-report-table td button
+):not(:disabled):not([aria-disabled="true"]):hover::after {
+  transform: translateX(390%) skewX(-18deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    .auth-button,
+    .login-button,
+    .add-task-btn,
+    .add-task-header-btn,
+    .save-weekly-task,
+    .save-btn,
+    .edit-btn,
+    .weekly-report-page button,
+    .monthly-report-buttons button,
+    .monthly-report-table td button
+  )::after {
+    transition-duration: 0.01ms;
+  }
+}

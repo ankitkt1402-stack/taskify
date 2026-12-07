@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Martel Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =============================================
+   Black, White & Blue Portal Theme Tokens
+   ============================================= */
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+  --border: #e2e8f0;
+  --muted-foreground: #52525b;
+  --card: #ffffff;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --chart-1: #2563eb;
+
+  --primitive-radius-item: 0.625rem;
+  --primitive-radius-control-sm: 0.5rem;
+  --primitive-surface-hover: rgba(37, 99, 235, 0.07);
+  --primitive-surface-selected: rgba(37, 99, 235, 0.12);
+  --primitive-text-secondary: #3f3f46;
+  --primitive-ring: rgba(37, 99, 235, 0.4);
+
+  /* Unified Portal Tokens (Light: White / Black / Blue) */
+  --portal-bg: #ffffff;
+  --portal-surface: #ffffff;
+  --portal-surface-alt: #f8fafc;
+  --portal-surface-muted: #f1f5f9;
+  --portal-border: #e2e8f0;
+  --portal-border-strong: #cbd5e1;
+  --portal-text: #09090b;
+  --portal-text-secondary: #27272a;
+  --portal-muted: #52525b;
+  --portal-blue: #2563eb;
+  --portal-blue-hover: #1d4ed8;
+  --portal-blue-dark: #1e3a8a;
+  --portal-blue-soft: #eff6ff;
+  --portal-blue-soft-hover: #dbeafe;
+  --portal-blue-border: #bfdbfe;
+  --portal-shadow: 0 8px 28px rgba(9, 9, 11, 0.05);
+  --portal-shadow-hover: 0 12px 30px rgba(37, 99, 235, 0.1);
+  --portal-input-bg: #ffffff;
+  --portal-table-head: #f8fafc;
+  --portal-row-hover: #f8fafc;
+}
+
+.dark {
+  --background: #090d16;
+  --foreground: #f8fafc;
+  --border: #1e293b;
+  --muted-foreground: #94a3b8;
+  --card: #0f1623;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --chart-1: #3b82f6;
+
+  --primitive-surface-hover: rgba(59, 130, 246, 0.12);
+  --primitive-surface-selected: rgba(59, 130, 246, 0.2);
+  --primitive-text-secondary: #cbd5e1;
+  --primitive-ring: rgba(59, 130, 246, 0.5);
+
+  /* Unified Portal Tokens (Night: Black / White / Blue) */
+  --portal-bg: #05070b;
+  --portal-surface: #0c111b;
+  --portal-surface-alt: #111827;
+  --portal-surface-muted: #162033;
+  --portal-border: #1e293b;
+  --portal-border-strong: #334155;
+  --portal-text: #ffffff;
+  --portal-text-secondary: #e2e8f0;
+  --portal-muted: #94a3b8;
+  --portal-blue: #3b82f6;
+  --portal-blue-hover: #2563eb;
+  --portal-blue-dark: #1d4ed8;
+  --portal-blue-soft: rgba(37, 99, 235, 0.18);
+  --portal-blue-soft-hover: rgba(37, 99, 235, 0.28);
+  --portal-blue-border: rgba(59, 130, 246, 0.38);
+  --portal-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --portal-shadow-hover: 0 14px 34px rgba(37, 99, 235, 0.2);
+  --portal-input-bg: #0f1623;
+  --portal-table-head: #111827;
+  --portal-row-hover: #131c2e;
+}
+
+@theme {
+  --animate-aurora: aurora 60s linear infinite;
+
+  @keyframes aurora {
+    from {
+      background-position: 50% 50%, 50% 50%;
+    }
+    to {
+      background-position: 350% 50%, 350% 50%;
+    }
+  }
+
+  /* Pure Black, White & Blue Aurora Palette */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-transparent: transparent;
+
+  --color-blue-200: #bfdbfe;
+  --color-blue-300: #93c5fd;
+  --color-blue-400: #60a5fa;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+
+  --color-zinc-50: #ffffff;
+  --color-zinc-900: #05070b;
+}

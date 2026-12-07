@@ -1,0 +1,9 @@
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+!employee-task-portal/frontend/.env.iis
+employee-task-portal/ETMP-backend/
+employee-task-portal/Taskify-deploy/
+employee-task-portal/mobile/

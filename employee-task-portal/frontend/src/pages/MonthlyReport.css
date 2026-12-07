@@ -1,0 +1,477 @@
+
+/* =========================================
+   MONTHLY REPORT - PROFESSIONAL UI
+========================================= */
+
+.monthly-report-page {
+  min-height: 100%;
+  padding: 28px clamp(16px, 3vw, 40px);
+  background: transparent;
+  color: var(--portal-text);
+  font-family: "Martel Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.monthly-report-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-bottom: 28px;
+  padding: 26px 30px;
+  background: var(--portal-surface);
+  border: 1px solid var(--portal-border);
+  border-radius: 20px;
+  box-shadow: var(--portal-shadow);
+}
+
+.monthly-report-header h1 {
+  margin: 0 0 9px;
+  color: var(--portal-text);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+
+.monthly-report-header p {
+  margin: 0;
+  color: var(--portal-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   HEADER BUTTONS
+========================================= */
+
+.monthly-report-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.monthly-report-buttons input[type="month"] {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--portal-border-strong);
+  border-radius: 10px;
+  background: var(--portal-input-bg);
+  color: var(--portal-text);
+  font: inherit;
+  outline: none;
+  cursor: pointer;
+}
+
+.monthly-report-buttons input[type="month"]:focus {
+  border-color: var(--portal-blue);
+  box-shadow: 0 0 0 3px var(--portal-blue-soft);
+}
+
+.monthly-report-buttons button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 17px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: var(--portal-blue);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.monthly-report-buttons button:hover:not(:disabled) {
+  background: var(--portal-blue-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.24);
+}
+
+.monthly-report-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.monthly-report-buttons .back-dashboard-btn {
+  background: #ffffff;
+  color: #3155be;
+  border-color: #d5e0f2;
+}
+
+.monthly-report-buttons .back-dashboard-btn:hover {
+  background: #edf3ff;
+  border-color: #b8cbff;
+}
+
+/* =========================================
+   SUCCESS AND ERROR MESSAGES
+========================================= */
+
+.monthly-success,
+.monthly-error {
+  padding: 14px 18px;
+  margin: 0 0 20px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.monthly-success {
+  background: #e9fbf0;
+  border: 1px solid #b7efcc;
+  color: #137344;
+}
+
+.monthly-error {
+  background: #fff0f1;
+  border: 1px solid #ffcbd0;
+  color: #b42336;
+}
+
+/* =========================================
+   TABLE CONTAINER
+========================================= */
+
+.monthly-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e1e8f2;
+  border-radius: 18px;
+  box-shadow: 0 8px 26px rgba(27, 48, 87, 0.055);
+}
+
+/* =========================================
+   MONTHLY REPORT TABLE
+========================================= */
+
+.monthly-report-table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  background: #ffffff;
+}
+
+.monthly-report-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 17px 14px;
+  background: #eaf0fc;
+  border-bottom: 1px solid #dbe4f2;
+  color: #243d6b;
+  font-size: 13px;
+  font-weight: 750;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.monthly-report-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #e8edf5;
+  color: #304261;
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.monthly-report-table tbody tr {
+  transition: background 0.18s ease;
+}
+
+.monthly-report-table tbody tr:nth-child(even) {
+  background: #fafcff;
+}
+
+.monthly-report-table tbody tr:hover {
+  background: #f0f5ff;
+}
+
+.monthly-report-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Column widths */
+
+.monthly-report-table th:nth-child(1),
+.monthly-report-table td:nth-child(1) {
+  width: 65px;
+}
+
+.monthly-report-table th:nth-child(2),
+.monthly-report-table td:nth-child(2) {
+  width: 125px;
+}
+
+.monthly-report-table th:nth-child(3),
+.monthly-report-table td:nth-child(3) {
+  width: 115px;
+}
+
+.monthly-report-table th:nth-child(4),
+.monthly-report-table td:nth-child(4) {
+  width: 290px;
+}
+
+.monthly-report-table th:nth-child(5),
+.monthly-report-table td:nth-child(5) {
+  width: 255px;
+}
+
+.monthly-report-table th:nth-child(6),
+.monthly-report-table td:nth-child(6) {
+  width: 185px;
+}
+
+.monthly-report-table th:nth-child(7),
+.monthly-report-table td:nth-child(7) {
+  width: 105px;
+}
+
+.monthly-report-table th:nth-child(8),
+.monthly-report-table td:nth-child(8) {
+  width: 90px;
+}
+
+/* =========================================
+   TEXTAREAS
+========================================= */
+
+.monthly-report-table textarea {
+  display: block;
+  width: 100%;
+  min-height: 85px;
+  padding: 12px;
+  border: 1px solid #d5dfed;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #243b64;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.monthly-report-table textarea::placeholder {
+  color: #94a3b8;
+}
+
+.monthly-report-table textarea:focus {
+  border-color: #4774f5;
+  box-shadow: 0 0 0 3px rgba(49, 94, 251, 0.10);
+}
+
+/* =========================================
+   SELECT AND HOURS INPUT
+========================================= */
+
+.monthly-report-table select,
+.monthly-report-table input[type="number"] {
+  display: block;
+  width: 100%;
+  min-height: 41px;
+  padding: 9px 10px;
+  border: 1px solid #d5dfed;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #243b64;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.monthly-report-table select:focus,
+.monthly-report-table input[type="number"]:focus {
+  border-color: #4774f5;
+  box-shadow: 0 0 0 3px rgba(49, 94, 251, 0.10);
+}
+
+/* =========================================
+   SAVE BUTTON
+========================================= */
+
+.monthly-report-table td button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  min-width: 62px;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 9px;
+  background: #2861ed;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.monthly-report-table td button:hover {
+  background: #194bd0;
+  transform: translateY(-1px);
+}
+
+.monthly-report-table td button:active {
+  transform: translateY(0);
+}
+
+.monthly-hours-chart {
+  margin-bottom: 22px;
+  padding: 22px 24px 12px;
+  border: 1px solid var(--portal-border);
+  border-radius: 16px;
+  background: var(--portal-surface);
+  box-shadow: var(--portal-shadow);
+}
+
+.monthly-hours-chart .report-chart-heading h2 {
+  margin: 0;
+  color: var(--portal-text);
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.monthly-hours-chart .report-chart-heading p {
+  margin: 6px 0 0;
+  color: var(--portal-muted);
+  font-size: 13px;
+}
+
+.monthly-hours-chart .report-chart-heading > strong {
+  color: var(--portal-text);
+  font-size: 20px;
+  white-space: nowrap;
+}
+
+.monthly-hours-chart .report-chart-heading > strong span {
+  color: var(--portal-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.monthly-hours-chart .report-chart-empty {
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+  color: var(--portal-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+/* =========================================
+   LOADING TEXT
+========================================= */
+
+.monthly-report-page > p:not(.monthly-success):not(.monthly-error) {
+  padding: 35px;
+  border: 1px solid #e1e8f2;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #64748b;
+  text-align: center;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+  .monthly-report-page {
+    padding: 20px;
+  }
+
+  .monthly-report-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .monthly-report-buttons {
+    justify-content: flex-start;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .monthly-report-page {
+    padding: 12px;
+  }
+
+  .monthly-report-header {
+    gap: 18px;
+    padding: 18px;
+    border-radius: 15px;
+  }
+
+  .monthly-report-header h1 {
+    font-size: 25px;
+  }
+
+  .monthly-hours-chart {
+    padding: 18px 14px 10px;
+  }
+
+  .monthly-report-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .monthly-report-buttons input[type="month"],
+  .monthly-report-buttons button {
+    width: 100%;
+    min-width: 0;
+    font-size: 12px;
+  }
+
+  .monthly-report-table {
+    min-width: 1100px;
+  }
+}
+
+
+/* Bold Date and Day columns */
+.monthly-report-table tbody td:nth-child(2),
+.monthly-report-table tbody td:nth-child(3) {
+  font-weight: 700;
+  color: #172554;
+}
+
+/* Optional: Bold table headings too */
+.monthly-report-table thead th:nth-child(2),
+.monthly-report-table thead th:nth-child(3) {
+  font-weight: 800;
+}
+
+/* Highlight the complete Sunday row */
+.monthly-report-table tbody tr.sunday-row {
+    background-color: #ffe0e0;
+}
+
+/* Keep cells highlighted */
+.monthly-report-table tbody tr.sunday-row td {
+    background-color: #ffe0e0;
+}
+
+/* Optional: slightly darker Sunday text */
+.monthly-report-table tbody tr.sunday-row td:first-child,
+.monthly-report-table tbody tr.sunday-row td:nth-child(2),
+.monthly-report-table tbody tr.sunday-row td:nth-child(3) {
+    color: #e72e2e;
+    font-weight: 600;
+}
